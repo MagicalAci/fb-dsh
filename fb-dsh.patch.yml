@@ -1,0 +1,10 @@
+# 飞粿 DSH 覆盖配置
+# 禁用 DSH 默认弹窗，替换为飞粿版本
+
+# 禁用内测声明
+- id: ui-settings-models
+  disabled: true
+
+# 禁用 DeepSeek API Key 配置弹窗
+- id: onboarding-models-deepseek
+  disabled: true

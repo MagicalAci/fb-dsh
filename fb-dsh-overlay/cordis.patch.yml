@@ -1,0 +1,14 @@
+# 飞粿 DSH 覆盖配置
+# 通过 --patch 参数加载此文件
+
+# 禁用 DSH 默认弹窗
+- id: ui-settings-models
+  disabled: true
+
+# 内测声明
+- id: welcome-notice
+  disabled: true
+
+# 禁用 DeepSeek API Key 配置弹窗
+- id: onboarding-deepseek
+  disabled: true
