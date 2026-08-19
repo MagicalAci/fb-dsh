@@ -1,0 +1,26 @@
+{
+  "name": "@feibo/auth",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "飞粿邮箱认证插件 - 基于 @feibo.cn 后缀校验",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "devDependencies": {
+    "tsdown": "^0.5.0",
+    "typescript": "^5.5.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "fb-dsh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "飞粿内部 AI 协作工作台 - 基于 DeepSeek Harness",
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "clean": "pnpm -r clean",
+    "dsh": "pnpm -F @feibo/dsh-plugin-subscriptions dsh"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "@feibo/sessions",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "飞粿会话管理插件 - Supabase 会话存储与同步",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "devDependencies": {
+    "tsdown": "^0.5.0",
+    "typescript": "^5.5.0"
+  }
+}
